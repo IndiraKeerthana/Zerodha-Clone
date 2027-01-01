@@ -97,7 +97,7 @@ function CreateTicket() {
                                 }}>
                                     <p style={{ marginTop: '12px' }}>
                                         Browse articles in <strong>{cat.name}</strong> or{' '}
-                                        <a href="#" style={{ color: '#387ed1' }}>create a ticket</a>.
+                                        <span className="text-muted">create a ticket</span>.
                                     </p>
                                 </div>
                             )}
@@ -119,9 +119,9 @@ function CreateTicket() {
                         <ul style={{ listStyle: 'disc', paddingLeft: '18px', margin: 0 }}>
                             {announcements.map((a, i) => (
                                 <li key={i} style={{ marginBottom: i < announcements.length - 1 ? '10px' : 0 }}>
-                                    <a href={a.href} style={{ color: '#387ed1', fontSize: '14px' }}>
+                                    <span className="text-muted" style={{ fontSize: '14px' }}>
                                         {a.text}
-                                    </a>
+                                    </span>
                                 </li>
                             ))}
                         </ul>
@@ -149,9 +149,7 @@ function CreateTicket() {
                                 padding: '13px 20px',
                                 borderBottom: i < quickLinks.length - 1 ? '1px solid #f0f0f0' : 'none',
                             }}>
-                                <a href="#" style={{ color: '#387ed1', fontSize: '14px' }}>
-                                    {link}
-                                </a>
+                                <span className="text-muted">{link}</span>
                             </div>
                         ))}
                     </div>

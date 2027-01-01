@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 
 function Pricing() {
     return (
@@ -7,7 +8,7 @@ function Pricing() {
                 <div className="col-12 col-lg-4 mb-4 mb-lg-0">
                     <h1 className="mb-3 fs-3">Unbeatable pricing</h1>
                     <p>We pioneered the concept of discount broking and price transparency in India. Flat fees and no hidden charges.</p>
-                    <a href="" className = "" style = {{textDecoration: "none"}}>See pricing <i className="fa-solid fa-arrow-right-long"></i></a>
+                    <Link to="/pricing" className = "" style = {{textDecoration: "none"}}>See pricing <i className="fa-solid fa-arrow-right-long"></i></Link>
                 </div>
                 <div className="d-none d-lg-block col-lg-2"></div>
                 <div className="col-12 col-lg-6 mb-4 mb-lg-5">

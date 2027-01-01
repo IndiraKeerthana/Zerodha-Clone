@@ -18,12 +18,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Regenerate frontend lockfile for repair
-        if: matrix.app == 'frontend'
-        working-directory: frontend
-        run: |
-          npm install --package-lock-only --ignore-scripts --no-audit --no-fund
-          git diff -- package-lock.json
       - name: Install dependencies
         working-directory: ${{ matrix.app }}
         run: npm ci
