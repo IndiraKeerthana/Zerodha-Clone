@@ -22,14 +22,14 @@ function RightSection({
                     }}>{productDescription}</p>
 
                     <div className="mt-4 d-flex gap-4 flex-wrap justify-content-center justify-content-md-start">
-                        <a href={learnMore} className="" style={{ textDecoration: "none" }} >Learn More <i className="fa-solid fa-arrow-right-long"></i></a>
+                        {learnMore && learnMore !== '#' ? (<a href={learnMore} className="" style={{ textDecoration: "none" }} >Learn More <i className="fa-solid fa-arrow-right-long"></i></a>) : null}
                     </div>
 
                 </div>
 
                 {/* Right Image */}
                 <div className="col-12 col-lg-7 text-center mb-5 mb-lg-0">
-                    <img src={imageURL} className="img-fluid" style={{ maxWidth: "90%" }} />
+                    <img src={imageURL} alt={productName} className="img-fluid" style={{ maxWidth: "90%" }} />
                 </div>
             </div>
         </div>

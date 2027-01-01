@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 
 function Stats() {
     return (
@@ -21,10 +22,10 @@ function Stats() {
 
                 </div>
                 <div className="col-12 col-lg-6 mb-4 mb-lg-5">
-                    <img src="media\ecosystem.png" className="img-fluid" style = {{width: "100%"}} alt="Ecosystem" />
+                    <img src="media/ecosystem.png" className="img-fluid" style = {{width: "100%"}} alt="Ecosystem" />
                     <div className="text-center d-flex flex-wrap gap-3 justify-content-center mt-3">
-                        <a href="" className="mx-lg-4" style = {{textDecoration: "none"}}>Explore our Products <i className="fa-solid fa-arrow-right-long"></i></a>
-                        <a href="" style = {{textDecoration: "none"}}>Try kite demo <i className="fa-solid fa-arrow-right-long"></i></a>
+                        <Link to="/product" className="mx-lg-4" style = {{textDecoration: "none"}}>Explore our Products <i className="fa-solid fa-arrow-right-long"></i></Link>
+                        <span className="text-muted">Try kite demo</span>
                     </div>
                 </div>
             </div>

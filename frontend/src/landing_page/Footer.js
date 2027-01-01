@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 
 function Footer() {
     return (
@@ -11,36 +12,36 @@ function Footer() {
                     </div>
                     <div className="col-12 col-md-6 col-lg footer-links mb-4 mb-lg-0">
                         <p>Company</p>
-                        <a href="">About</a><br />
-                        <a href="">Philosophy</a><br />
-                        <a href="">Press & media</a><br />
-                        <a href="">Careers</a><br />
-                        <a href="">Zerodha Cares (CSR)</a><br />
-                        <a href="">Zerodha.tech</a><br />
-                        <a href="">Open source</a><br />
-                        <a href="">Referral program</a><br />
+                        <Link to="/about">About</Link><br />
+                        <span className="text-muted">Philosophy</span><br />
+                        <span className="text-muted">Press & media</span><br />
+                        <span className="text-muted">Careers</span><br />
+                        <span className="text-muted">Zerodha Cares (CSR)</span><br />
+                        <span className="text-muted">Zerodha.tech</span><br />
+                        <span className="text-muted">Open source</span><br />
+                        <span className="text-muted">Referral program</span><br />
                     </div>
                     <div className="col-12 col-md-6 col-lg footer-links mb-4 mb-lg-0">
                         <p>Support</p>
-                        <a href="">Contact us</a><br />
-                        <a href="">Support portal</a><br />
-                        <a href="">How to file a complaint?</a><br />
-                        <a href="">Status of your complaints</a><br />
-                        <a href="">Bulletin</a><br />
-                        <a href="">Circular</a><br />
-                        <a href="">Z-Connect blog</a><br />
-                        <a href="">Downloads</a><br />
+                        <Link to="/support">Contact us</Link><br />
+                        <Link to="/support">Support portal</Link><br />
+                        <span className="text-muted">How to file a complaint?</span><br />
+                        <span className="text-muted">Status of your complaints</span><br />
+                        <span className="text-muted">Bulletin</span><br />
+                        <span className="text-muted">Circular</span><br />
+                        <span className="text-muted">Z-Connect blog</span><br />
+                        <span className="text-muted">Downloads</span><br />
                     </div>
                     <div className="col-12 col-md-6 col-lg footer-links">
                         <p>Account</p>
-                        <a href="">Open demat account</a><br />
-                        <a href="">Minor demat account</a><br />
-                        <a href="">NRI demat account</a><br />
-                        <a href="">HUF demat account</a><br />
-                        <a href="">Commodity</a><br />
-                        <a href="">Dematerialisation</a><br />
-                        <a href="">Fund transfer</a><br />
-                        <a href="">MTF</a><br />
+                        <span className="text-muted">Open demat account</span><br />
+                        <span className="text-muted">Minor demat account</span><br />
+                        <span className="text-muted">NRI demat account</span><br />
+                        <span className="text-muted">HUF demat account</span><br />
+                        <span className="text-muted">Commodity</span><br />
+                        <span className="text-muted">Dematerialisation</span><br />
+                        <span className="text-muted">Fund transfer</span><br />
+                        <span className="text-muted">MTF</span><br />
                     </div>
                 </div>
                 <div className="mt-5 text-muted text-small">
@@ -64,15 +65,15 @@ function Footer() {
                 </div>
 
                 <div className="d-flex justify-content-center gap-3 gap-lg-4 mt-4 footer-links bottom-links flex-wrap text-center">
-                    <a href="">NSE</a>
-                    <a href="">BSE</a>
-                    <a href="">MCX</a>
-                    <a href="">Terms & conditions</a>
-                    <a href="">Policies & procedures</a>
-                    <a href="">Privacy policy</a>
-                    <a href="">Disclosure</a>
-                    <a href="">For investor's attention</a>
-                    <a href="">Investor charter</a>
+                    <span className="text-muted">NSE</span>
+                    <span className="text-muted">BSE</span>
+                    <span className="text-muted">MCX</span>
+                    <span className="text-muted">Terms & conditions</span>
+                    <span className="text-muted">Policies & procedures</span>
+                    <span className="text-muted">Privacy policy</span>
+                    <span className="text-muted">Disclosure</span>
+                    <span className="text-muted">For investor's attention</span>
+                    <span className="text-muted">Investor charter</span>
                 </div>
             </div>
         </footer>

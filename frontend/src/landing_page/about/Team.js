@@ -44,7 +44,7 @@ function Team() {
                     </p>
 
                     <p>
-                        Connect on <a href="https://github.com/IndiraKeerthana" target='_blank'>GitHub</a>/ <a href="https://www.linkedin.com/in/indira-keerthana-pulla/" target='_blank'>LinkedIn</a> / <a href="https://indirakeerthana.github.io/IndiraKeerthana-Portfolio/index.html" target='_blank'>Portfolio</a>
+                        Connect on <a href="https://github.com/IndiraKeerthana" target='_blank' rel="noopener noreferrer">GitHub</a>/ <a href="https://www.linkedin.com/in/indira-keerthana-pulla/" target='_blank' rel="noopener noreferrer">LinkedIn</a> / <a href="https://indirakeerthana.github.io/IndiraKeerthana-Portfolio/index.html" target='_blank' rel="noopener noreferrer">Portfolio</a>
                     </p>
                 </div>
             </div>

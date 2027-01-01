@@ -14,7 +14,7 @@ function LeftSection({
             <div className="row align-items-center justify-content-between gy-5">
                 {/* Left Image */}
                 <div className="col-12 col-lg-7 text-center mb-5 mb-lg-0">
-                    <img src={imageURL} className="img-fluid" style={{ maxWidth: "90%" }} />
+                    <img src={imageURL} alt={productName} className="img-fluid" style={{ maxWidth: "90%" }} />
                 </div>
 
                 {/* Right Text */}
@@ -28,22 +28,22 @@ function LeftSection({
                     }}>{productDescription}</p>
 
                     <div className="mt-4 d-flex gap-4 flex-wrap justify-content-center justify-content-md-start">
-                        <a href={tryDemo} style={{ textDecoration: "none" }}>Try Demo <i className="fa-solid fa-arrow-right-long"></i></a>
+                        {tryDemo && tryDemo !== '#' ? (<a href={tryDemo} style={{ textDecoration: "none" }}>Try Demo <i className="fa-solid fa-arrow-right-long"></i></a>) : null}
 
-                        <a href={learnMore} className="ms-md-4" style={{ textDecoration: "none" }} >Learn More <i className="fa-solid fa-arrow-right-long"></i></a>
+                        {learnMore && learnMore !== '#' ? (<a href={learnMore} className="ms-md-4" style={{ textDecoration: "none" }} >Learn More <i className="fa-solid fa-arrow-right-long"></i></a>) : null}
                     </div>
 
                     <div className="mt-4 d-flex gap-3 flex-wrap justify-content-center justify-content-md-start">
-                        <a href={googlePlay}>
-                            <img src="media\googlePlayBadge.svg" className="img-fluid"
+                        {googlePlay && googlePlay !== '#' ? (<a href={googlePlay}>
+                            <img src="media/googlePlayBadge.svg" alt="Google Play" className="img-fluid"
                                 style={{ maxWidth: "170px" }}
                             />
-                        </a>
+                        </a>) : null}
 
-                        <a href={appStore}>
-                            <img src="media\appstoreBadge.svg" className="img-fluid"
+                        {appStore && appStore !== '#' ? (<a href={appStore}>
+                            <img src="media/appstoreBadge.svg" alt="App Store" className="img-fluid"
                                 style={{ maxWidth: "170px" }} />
-                        </a>
+                        </a>) : null}
                     </div>
 
                 </div>
